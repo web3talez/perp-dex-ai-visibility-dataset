@@ -1,69 +1,46 @@
 # Perp DEX AI Visibility Dataset
 
-An open research dataset from [Web3talez](https://web3talez.com): how perpetual DEXs appeared in 32 AI search answers, which sources those answers cited, and how those observations compared with reported trading volume and sampled website accessibility.
+What makes an AI search engine recommend one perpetual DEX over another? Does trading volume determine which exchanges get recommended, or can smaller exchanges compete for visibility?
 
-**Version 1.0.0 · AI sample: 7 November 2026 · Market snapshot: 6 November 2026 · Released: 26 December 2026**
 
-[Read the original research](https://web3talez.com/research/how-to-set-up-your-perp-dex-for-ai-visibility) · [Methodology](docs/methodology.md) · [Data dictionary](docs/data_dictionary.md) · [Limitations](docs/limitations.md) · [Quality checks](docs/quality_checks.md)
 
-![Web3talez perp DEX AI visibility research](visualisations/repository-cover.png)
+We explored these questions at Web3talez in November 2026. This repository contains the data behind our findings and is the first dataset we are making publicly available.
 
-## What is included
+## What's inside
 
-| Evidence | Records | Where to start |
-|---|---:|---|
-| Independent questions and complete answer text | 32, across eight categories | `data/raw/responses.csv` |
-| Displayed citation occurrences | 182 | `data/raw/citations.csv` |
-| Unique citation pages after source normalization | 104 (111 distinct original URLs) | `data/processed/citations_annotated.csv` |
-| Search-discovered entries | 1,845 | `data/raw/consulted_sources.csv` |
-| Screened exchange mentions | 126, including 80 explicit picks/shortlists | `data/processed/audited_recommendations.csv` |
-| Market snapshot | 12 venues; 11 in the primary comparison | `data/processed/market_vs_chatgpt.csv` |
-| Sampled HTTP observations | 65 across 23 roots and 12 exchanges | `data/processed/http_page_audit.csv` |
-| Hyperlink occurrences | 2,068; repeated links retained | `data/processed/internal_link_edges.csv` |
-| Dated campaign observations | 15 across five exchanges | `data/processed/prompt4_campaign_timeline.csv` |
+- 32 AI-generated answers across eight question categories
+- 182 citations covering 104 unique pages
+- 1,845 search results
+- 126 screened exchange mentions, including 80 explicit recommendations and shortlists
+- Market data for 12 exchanges, 11 of which were included in the primary comparison
+- Technical website audits and marketing campaign evidence
 
-Every CSV has a matching JSON array. JSON cell values remain strings to preserve CSV content exactly; blank strings mean missing or inapplicable, not zero. See the data dictionary for types and units.
+The repository includes 20 datasets in CSV and JSON formats, alongside our research methodology, data dictionary, charts and reproduction scripts.
 
-## What the study found
+## About the research
 
-Hyperliquid appeared on 16 explicit shortlists, Lighter on 10 and dYdX on nine. Official exchange websites and documentation supplied 124 of the 182 displayed citation occurrences (68.1%). Recommendations changed with the question: specialist venues could appear for specific markets or trading needs.
+We collected the data on 7 November 2026 and compared our findings with market data from 6 November 2026.
 
-These are different outcomes. A search result is not a displayed citation; a citation or factual mention is not necessarily a trading recommendation. This is one response per question from one date, not a measure of consumer ChatGPT recommendation probability or a causal test of what drives AI visibility.
 
-## Use the data
 
-Download the repository using **Code → Download ZIP**, unzip it, and open a CSV in your spreadsheet application. Researchers can run the included Python examples without an API key:
+This study captures AI search behaviour at a particular point in time. It does not establish causation or directly represent the consumer ChatGPT experience. We've documented these and other limitations in `docs/limitations.md`.
 
-```sh
-python3 scripts/load_dataset.py
-python3 scripts/validate_dataset.py
-python3 scripts/export_json.py
-```
 
-`validate_dataset.py` recomputes the headline counts, checks identifiers and joins, reconciles CSV/JSON pairs, and verifies file checksums. `export_json.py` regenerates the JSON mirrors. Existing charts and their adapted reproduction script are in `visualisations/` and `scripts/analysis_figures.py`:
 
-```sh
-python3 -m pip install -r scripts/requirements.txt
-python3 scripts/analysis_figures.py
-```
+You can read the full research on [Web3talez](https://web3talez.com/research/how-to-set-up-your-perp-dex-for-ai-visibility).
 
-The collection runner and original API JSON envelopes are not distributed in this release. Full saved answer text, prompts, timestamps, citations and search entries are included. Rerunning today's model would be a new experiment, not an exact replay of the historical answers.
+## Using the data
 
-## Repository structure
+We welcome researchers, developers, marketers and anyone interested in understanding how AI search engines discover and recommend Web3 products to explore, analyse and build with this dataset.
 
-```text
-data/raw/          Saved answer, citation and search-entry tables
-data/processed/    Analyst labels, annotations, joins and sampled audits
-docs/              Method, every column, findings, limitations and provenance
-scripts/           Loading, validation, JSON export and chart reproduction
-visualisations/    Original research charts and Web3talez cover
-notebooks/         Scope note; no original analysis notebook recovered
-```
 
-## Citation and reuse
 
-Cite **Web3talez (2026), Perp DEX AI Visibility Dataset, version 1.0.0**, with [this repository](https://github.com/web3talez/perp-dex-ai-visibility-dataset) and the [original article](https://web3talez.com/research/how-to-set-up-your-perp-dex-for-ai-visibility). GitHub's citation menu uses `CITATION.cff`. No DOI has been assigned.
+If you publish something using our data, please cite:
 
-Web3talez's dataset compilation, annotations and documentation are released under **CC BY 4.0**. Scripts are under the **MIT License**; see [LICENSE](LICENSE) and [scripts/LICENSE](scripts/LICENSE). Third-party source material, brands and quotations retain their respective rights. The license does not grant rights Web3talez does not hold.
 
-Historical market values and AI-generated statements are research evidence, not current product specifications or trading advice. [Report an error](https://github.com/web3talez/perp-dex-ai-visibility-dataset/issues) with the file, row identifier and supporting evidence.
+
+Web3talez (2026). *Perp DEX AI Visibility Dataset*. Version 1.0.0.
+
+
+
+The dataset compilation and documentation are licensed under CC BY 4.0, and the scripts under MIT. Third-party rights remain with their respective owners.
