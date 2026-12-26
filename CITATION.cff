@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite Web3talez and the original research when using this dataset."
+title: "Perp DEX AI Visibility Dataset"
+authors:
+  - name: "Web3talez"
+    website: "https://web3talez.com"
+version: 1.0.0
+date-released: 2026-12-26
+url: "https://github.com/web3talez/perp-dex-ai-visibility-dataset"
+repository-code: "https://github.com/web3talez/perp-dex-ai-visibility-dataset"
+license: CC-BY-4.0
+abstract: "Historical observations from 32 independent AI search answers about perpetual DEXs, with citations, search-discovered entries, screened recommendations, reported market activity and sampled website audits."
+keywords:
+  - AI search
+  - perpetual DEX
+  - AEO
+  - citations
