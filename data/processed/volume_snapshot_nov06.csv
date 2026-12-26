@@ -1,0 +1,13 @@
+dex,date_utc,reported_volume_30d_usd,open_interest_usd,source_url,data_quality_note
+Hyperliquid,2026-11-06,243465000000,7407000000,https://defillama.com/perps?groupBy=Monthly,Protocol-level; investigate HIP-3/operator boundaries
+Aster,2026-11-06,48760000000,1371000000,https://defillama.com/perps?groupBy=Monthly,Reported volume may include incentive-driven activity
+Variational,2026-11-06,72090000000,848780000,https://defillama.com/perps?groupBy=Monthly,Reported volume; no normalized 24h value on table
+Lighter,2026-11-06,77109000000,684850000,https://defillama.com/perps?groupBy=Monthly,Reported volume exceeds normalized 24h volume in snapshot
+GRVT,2026-11-06,15232000000,403480000,https://defillama.com/perps?groupBy=Monthly,Reported volume
+GMX,2026-11-06,24218000000,236770000,https://defillama.com/perps?groupBy=Monthly,"Strong 7-day growth, 30-day volume still comparable at published aggregate"
+edgeX,2026-11-06,18994000000,159530000,https://defillama.com/perps?groupBy=Monthly,Reported volume
+Pacifica,2026-11-06,11165000000,56530000,https://defillama.com/perps?groupBy=Monthly,Reported volume
+dYdX,2026-11-06,1151000000,43550000,https://defillama.com/perps?groupBy=Monthly,Protocol-wide listing; confirm chain/product naming
+Paradex,2026-11-06,294530000,12460000,https://defillama.com/perps?groupBy=Monthly,Reported volume
+Ostium,2026-11-06,118020000,8640000,https://defillama.com/perps?groupBy=Monthly,Reported volume
+Drift,2026-11-06,1300000,111878,https://defillama.com/perps?groupBy=Monthly,Coverage likely incomplete/adapter anomaly; EXCLUDE from primary rank test

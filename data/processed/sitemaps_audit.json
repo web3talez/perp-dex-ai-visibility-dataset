@@ -1,0 +1,452 @@
+[
+  {
+    "dex": "Hyperliquid",
+    "root": "https://hyperliquid.xyz",
+    "sitemap_url": "https://hyperliquid.xyz/sitemap.xml",
+    "http_status": "403",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Hyperliquid",
+    "root": "https://hyperliquid.xyz",
+    "sitemap_url": "https://hyperliquid.xyz/sitemap_index.xml",
+    "http_status": "403",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Hyperliquid",
+    "root": "https://hyperliquid.gitbook.io",
+    "sitemap_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/sitemap.xml",
+    "http_status": "200",
+    "url_count": "3",
+    "first_200_urls": "https://hyperliquid.gitbook.io/hyperliquid-docs/sitemap-pages.xml | https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools/sitemap-pages.xml | https://hyperliquid.gitbook.io/hyperliquid-docs/support/sitemap-pages.xml",
+    "error": ""
+  },
+  {
+    "dex": "Hyperliquid",
+    "root": "https://hyperliquid.gitbook.io",
+    "sitemap_url": "https://hyperliquid.gitbook.io/sitemap.xml",
+    "http_status": "200",
+    "url_count": "3",
+    "first_200_urls": "https://hyperliquid.gitbook.io/hyperliquid-docs/sitemap-pages.xml | https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools/sitemap-pages.xml | https://hyperliquid.gitbook.io/hyperliquid-docs/support/sitemap-pages.xml",
+    "error": ""
+  },
+  {
+    "dex": "Hyperliquid",
+    "root": "https://hyperliquid.gitbook.io",
+    "sitemap_url": "https://hyperliquid.gitbook.io/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "GMX",
+    "root": "https://gmx.io",
+    "sitemap_url": "https://gmx.io/sitemap.xml",
+    "http_status": "200",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "GMX",
+    "root": "https://gmx.io",
+    "sitemap_url": "https://gmx.io/sitemap_index.xml",
+    "http_status": "200",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "GMX",
+    "root": "https://docs.gmx.io",
+    "sitemap_url": "https://docs.gmx.io/sitemap.xml",
+    "http_status": "200",
+    "url_count": "192",
+    "first_200_urls": "https://docs.gmx.io/markdown-page/ | https://docs.gmx.io/search/ | https://docs.gmx.io/docs/ai-agents/overview/ | https://docs.gmx.io/docs/ai-agents/plugins-and-skills/",
+    "error": ""
+  },
+  {
+    "dex": "GMX",
+    "root": "https://docs.gmx.io",
+    "sitemap_url": "https://docs.gmx.io/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "dYdX",
+    "root": "https://dydx.trade",
+    "sitemap_url": "https://dydx.trade/sitemap.xml",
+    "http_status": "200",
+    "url_count": "88",
+    "first_200_urls": "https://dydx.trade/ | https://dydx.trade/terms | https://dydx.trade/markets | https://dydx.trade/DYDX",
+    "error": ""
+  },
+  {
+    "dex": "dYdX",
+    "root": "https://dydx.trade",
+    "sitemap_url": "https://dydx.trade/sitemap_index.xml",
+    "http_status": "200",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "dYdX",
+    "root": "https://docs.dydx.exchange",
+    "sitemap_url": "https://docs.dydx.exchange/sitemap.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "dYdX",
+    "root": "https://docs.dydx.exchange",
+    "sitemap_url": "https://docs.dydx.exchange/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Lighter",
+    "root": "https://lighter.exchange",
+    "sitemap_url": "https://lighter.exchange/sitemap.xml",
+    "http_status": "200",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Lighter",
+    "root": "https://lighter.exchange",
+    "sitemap_url": "https://lighter.exchange/sitemap_index.xml",
+    "http_status": "200",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Lighter",
+    "root": "https://docs.lighter.xyz",
+    "sitemap_url": "https://docs.lighter.xyz/sitemap.xml",
+    "http_status": "200",
+    "url_count": "5",
+    "first_200_urls": "https://docs.lighter.xyz/sitemap-pages.xml | https://docs.lighter.xyz/developers/sitemap-pages.xml | https://docs.lighter.xyz/api/sitemap-pages.xml | https://docs.lighter.xyz/evm/sitemap-pages.xml",
+    "error": ""
+  },
+  {
+    "dex": "Lighter",
+    "root": "https://docs.lighter.xyz",
+    "sitemap_url": "https://docs.lighter.xyz/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Aster",
+    "root": "https://www.asterdex.com",
+    "sitemap_url": "https://www.asterdex.com/sitemap.xml",
+    "http_status": "",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": "timeout: The read operation timed out"
+  },
+  {
+    "dex": "Aster",
+    "root": "https://www.asterdex.com",
+    "sitemap_url": "https://www.asterdex.com/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Aster",
+    "root": "https://docs.asterdex.com",
+    "sitemap_url": "https://docs.asterdex.com/sitemap.xml",
+    "http_status": "200",
+    "url_count": "1",
+    "first_200_urls": "https://docs.asterdex.com/sitemap-pages.xml",
+    "error": ""
+  },
+  {
+    "dex": "Aster",
+    "root": "https://docs.asterdex.com",
+    "sitemap_url": "https://docs.asterdex.com/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Variational",
+    "root": "https://www.variational.io",
+    "sitemap_url": "https://www.variational.io/sitemap.xml",
+    "http_status": "200",
+    "url_count": "14",
+    "first_200_urls": "https://www.variational.io/en | https://www.variational.io/zh | https://www.variational.io/fr | https://www.variational.io/ru",
+    "error": ""
+  },
+  {
+    "dex": "Variational",
+    "root": "https://www.variational.io",
+    "sitemap_url": "https://www.variational.io/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Variational",
+    "root": "https://docs.variational.io",
+    "sitemap_url": "https://docs.variational.io/sitemap.xml",
+    "http_status": "200",
+    "url_count": "1",
+    "first_200_urls": "https://docs.variational.io/sitemap-pages.xml",
+    "error": ""
+  },
+  {
+    "dex": "Variational",
+    "root": "https://docs.variational.io",
+    "sitemap_url": "https://docs.variational.io/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Drift",
+    "root": "https://www.drift.trade",
+    "sitemap_url": "https://www.drift.trade/sitemap.xml",
+    "http_status": "200",
+    "url_count": "127",
+    "first_200_urls": "https://www.drift.trade/audit | https://www.drift.trade/connect-by-drift-security-audit-by-ottersec | https://www.drift.trade/countdown | https://www.drift.trade/cyber-samurai-trading-competition",
+    "error": ""
+  },
+  {
+    "dex": "Drift",
+    "root": "https://www.drift.trade",
+    "sitemap_url": "https://www.drift.trade/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Drift",
+    "root": "https://docs.drift.trade",
+    "sitemap_url": "https://docs.velocity.exchange/sitemap.xml",
+    "http_status": "200",
+    "url_count": "1",
+    "first_200_urls": "https://docs.velocity.exchange/sitemap-0.xml",
+    "error": ""
+  },
+  {
+    "dex": "Drift",
+    "root": "https://docs.drift.trade",
+    "sitemap_url": "https://docs.drift.trade/sitemap.xml",
+    "http_status": "200",
+    "url_count": "1",
+    "first_200_urls": "https://docs.velocity.exchange/sitemap-0.xml",
+    "error": ""
+  },
+  {
+    "dex": "Drift",
+    "root": "https://docs.drift.trade",
+    "sitemap_url": "https://docs.drift.trade/sitemap_index.xml",
+    "http_status": "500",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Paradex",
+    "root": "https://www.paradex.trade",
+    "sitemap_url": "https://www.paradex.trade/sitemap.xml",
+    "http_status": "200",
+    "url_count": "95",
+    "first_200_urls": "https://paradex.trade | https://paradex.trade/terms-of-service | https://paradex.trade/restricted-persons | https://paradex.trade/media-kit",
+    "error": ""
+  },
+  {
+    "dex": "Paradex",
+    "root": "https://www.paradex.trade",
+    "sitemap_url": "https://www.paradex.trade/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Paradex",
+    "root": "https://docs.paradex.trade",
+    "sitemap_url": "https://docs.paradex.trade/sitemap.xml",
+    "http_status": "200",
+    "url_count": "668",
+    "first_200_urls": "https://docs.paradex.trade/home | https://docs.paradex.trade/docs/getting-started/what-is-paradex | https://docs.paradex.trade/docs/getting-started/roadmap | https://docs.paradex.trade/docs/getting-started/dime",
+    "error": ""
+  },
+  {
+    "dex": "Paradex",
+    "root": "https://docs.paradex.trade",
+    "sitemap_url": "https://docs.paradex.trade/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Ostium",
+    "root": "https://www.ostium.com",
+    "sitemap_url": "https://ostium.com/sitemap.xml",
+    "http_status": "308",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Ostium",
+    "root": "https://www.ostium.com",
+    "sitemap_url": "https://www.ostium.com/sitemap.xml",
+    "http_status": "200",
+    "url_count": "11",
+    "first_200_urls": "https://ostium.com/ | https://ostium.com/products | https://ostium.com/liquidity | https://ostium.com/markets",
+    "error": ""
+  },
+  {
+    "dex": "Ostium",
+    "root": "https://www.ostium.com",
+    "sitemap_url": "https://www.ostium.com/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Ostium",
+    "root": "https://docs.ostium.com",
+    "sitemap_url": "https://docs.ostium.com/sitemap.xml",
+    "http_status": "200",
+    "url_count": "98",
+    "first_200_urls": "https://docs.ostium.com/api-reference/liquidity/price-across-a-range-of-trade-sizes | https://docs.ostium.com/api-reference/liquidity/price-for-a-given-trade-size | https://docs.ostium.com/api-reference/markets | https://docs.ostium.com/api-reference/markets/every-listed-pair-and-its-live-state",
+    "error": ""
+  },
+  {
+    "dex": "Ostium",
+    "root": "https://docs.ostium.com",
+    "sitemap_url": "https://docs.ostium.com/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "GRVT",
+    "root": "https://grvt.io",
+    "sitemap_url": "https://grvt.io/sitemap.xml",
+    "http_status": "403",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "GRVT",
+    "root": "https://grvt.io",
+    "sitemap_url": "https://grvt.io/sitemap_index.xml",
+    "http_status": "403",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "GRVT",
+    "root": "https://help.grvt.io",
+    "sitemap_url": "https://help.grvt.io/sitemap.xml",
+    "http_status": "200",
+    "url_count": "197",
+    "first_200_urls": "https://help.grvt.io/en/articles/9610072-what-are-the-on-chain-elements-on-grvt | https://help.grvt.io/en/articles/9610076-what-are-the-off-chain-elements-on-grvt | https://help.grvt.io/en/articles/9610079-what-is-grvt-s-security-model | https://help.grvt.io/en/articles/9610086-how-does-grvt-s-security-model-differ-from-other-cexes-and-dexes",
+    "error": ""
+  },
+  {
+    "dex": "GRVT",
+    "root": "https://help.grvt.io",
+    "sitemap_url": "https://help.grvt.io/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "edgeX",
+    "root": "https://pro.edgex.exchange",
+    "sitemap_url": "https://pro.edgex.exchange/sitemap.xml",
+    "http_status": "200",
+    "url_count": "11",
+    "first_200_urls": "https://pro.edgex.exchange/sitemap-en-US.xml | https://pro.edgex.exchange/sitemap-zh-CN.xml | https://pro.edgex.exchange/sitemap-zh-TW.xml | https://pro.edgex.exchange/sitemap-ja-JP.xml",
+    "error": ""
+  },
+  {
+    "dex": "edgeX",
+    "root": "https://pro.edgex.exchange",
+    "sitemap_url": "https://pro.edgex.exchange/sitemap_index.xml",
+    "http_status": "200",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Pacifica",
+    "root": "https://www.pacifica.fi",
+    "sitemap_url": "https://pacifica.fi/sitemap.xml",
+    "http_status": "200",
+    "url_count": "1",
+    "first_200_urls": "https://pacifica.fi",
+    "error": ""
+  },
+  {
+    "dex": "Pacifica",
+    "root": "https://www.pacifica.fi",
+    "sitemap_url": "https://www.pacifica.fi/sitemap.xml",
+    "http_status": "200",
+    "url_count": "1",
+    "first_200_urls": "https://pacifica.fi",
+    "error": ""
+  },
+  {
+    "dex": "Pacifica",
+    "root": "https://www.pacifica.fi",
+    "sitemap_url": "https://www.pacifica.fi/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  },
+  {
+    "dex": "Pacifica",
+    "root": "https://docs.pacifica.fi",
+    "sitemap_url": "https://docs.pacifica.fi/sitemap.xml",
+    "http_status": "200",
+    "url_count": "227",
+    "first_200_urls": "https://docs.pacifica.fi/api-documentation/api | https://docs.pacifica.fi/api-documentation/api/api-faq | https://docs.pacifica.fi/api-documentation/api/api-faq/403-cloudfront | https://docs.pacifica.fi/api-documentation/api/api-faq/delayed-account_positions",
+    "error": ""
+  },
+  {
+    "dex": "Pacifica",
+    "root": "https://docs.pacifica.fi",
+    "sitemap_url": "https://docs.pacifica.fi/sitemap_index.xml",
+    "http_status": "404",
+    "url_count": "",
+    "first_200_urls": "",
+    "error": ""
+  }
+]

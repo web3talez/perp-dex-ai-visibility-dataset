@@ -1,0 +1,6 @@
+dex,chatgpt_sample_date,prompt_count,substantive_appearances,explicit_picks_or_shortlists,first_party_citation_occurrences,first_party_distinct_urls,observed_top_first_party_url,observed_top_first_party_citation_count,dated_marketing_events_verified,marketing_event_pages_directly_cited,reported_30d_volume_usd,volume_snapshot_date,research_limit
+Hyperliquid,2026-11-07,32,24,16,33,14,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,4,4,0,243465000000,2026-11-06,Events are historical/observational; no causation; 32 responses from one date
+Lighter,2026-11-07,32,11,10,5,2,https://assets.lighter.xyz/whitepaper.pdf,3,3,0,77109000000,2026-11-06,Events are historical/observational; no causation; 32 responses from one date
+dYdX,2026-11-07,32,14,9,13,7,https://docs.dydx.exchange/concepts-architecture/indexer,3,3,0,1151000000,2026-11-06,Events are historical/observational; no causation; 32 responses from one date
+Paradex,2026-11-07,32,6,5,7,6,https://docs.paradex.trade/docs/getting-started/bridges,2,2,0,294530000,2026-11-06,Events are historical/observational; no causation; 32 responses from one date
+Ostium,2026-11-07,32,4,4,11,7,https://docs.ostium.com/traders/welcome,2,3,0,118020000,2026-11-06,Events are historical/observational; no causation; 32 responses from one date

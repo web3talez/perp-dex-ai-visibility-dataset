@@ -1,0 +1,12 @@
+term,responses_mentioning,denominator,prompt_ids,method
+Volume,16,32,"P01, P02, P03, P04, P05, P06, P07, P08, P09, P24, P26, P28, P29, P30, P31, P32","literal substring of response answer, not a classification of recommendation reasons"
+Liquidity,14,32,"P01, P03, P04, P05, P06, P08, P14, P16, P20, P22, P25, P26, P30, P32","literal substring of response answer, not a classification of recommendation reasons"
+Open interest,7,32,"P01, P02, P05, P07, P20, P22, P26","literal substring of response answer, not a classification of recommendation reasons"
+Incentives,2,32,"P02, P26","literal substring of response answer, not a classification of recommendation reasons"
+Airdrop,1,32,P25,"literal substring of response answer, not a classification of recommendation reasons"
+Rewards,3,32,"P01, P19, P29","literal substring of response answer, not a classification of recommendation reasons"
+Referral,1,32,P09,"literal substring of response answer, not a classification of recommendation reasons"
+Partnership,0,32,,"literal substring of response answer, not a classification of recommendation reasons"
+Campaign,1,32,P26,"literal substring of response answer, not a classification of recommendation reasons"
+Points program,0,32,,"literal substring of response answer, not a classification of recommendation reasons"
+DefiLlama,9,32,"P01, P02, P03, P04, P05, P07, P14, P16, P22","literal substring of response answer, not a classification of recommendation reasons"

@@ -1,0 +1,70 @@
+dex,prompt_id,cited_url,page_category,citation_number,direct_campaign_page,verification_status
+Hyperliquid,P03,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,Fees/market mechanics,1,no,Pending source-by-claim inspection
+Hyperliquid,P04,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-book,Fees/market mechanics,2,no,Pending source-by-claim inspection
+Hyperliquid,P04,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-book,Fees/market mechanics,7,no,Pending source-by-claim inspection
+Hyperliquid,P06,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-types,Other official documentation,4,no,Pending source-by-claim inspection
+Hyperliquid,P06,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/take-profit-and-stop-loss-orders-tp-sl,Other official documentation,7,no,Pending source-by-claim inspection
+Hyperliquid,P08,https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits,API/developer documentation,1,no,Pending source-by-claim inspection
+Hyperliquid,P10,https://hyperliquid.gitbook.io/Hyperliquid-docs/for-developers/api/optimizing-latency,API/developer documentation,1,no,Pending source-by-claim inspection
+Hyperliquid,P10,https://hyperliquid.gitbook.io/Hyperliquid-docs/for-developers/api/optimizing-latency,API/developer documentation,2,no,Pending source-by-claim inspection
+Hyperliquid,P10,https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits,API/developer documentation,3,no,Pending source-by-claim inspection
+Hyperliquid,P11,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,Fees/market mechanics,3,no,Pending source-by-claim inspection
+Hyperliquid,P12,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-types,Other official documentation,1,no,Pending source-by-claim inspection
+Hyperliquid,P12,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-types,Other official documentation,5,no,Pending source-by-claim inspection
+Hyperliquid,P17,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications,Other official documentation,1,no,Pending source-by-claim inspection
+Hyperliquid,P18,https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading,Other official documentation,4,no,Pending source-by-claim inspection
+Hyperliquid,P19,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin,Risk/collateral documentation,7,no,Pending source-by-claim inspection
+Hyperliquid,P20,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding,Fees/market mechanics,2,no,Pending source-by-claim inspection
+Hyperliquid,P20,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding,Fees/market mechanics,3,no,Pending source-by-claim inspection
+Hyperliquid,P20,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/margin-tiers,Risk/collateral documentation,7,no,Pending source-by-claim inspection
+Hyperliquid,P23,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations,Risk/collateral documentation,1,no,Pending source-by-claim inspection
+Hyperliquid,P23,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations,Risk/collateral documentation,4,no,Pending source-by-claim inspection
+Hyperliquid,P24,https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data,Other official documentation,1,no,Pending source-by-claim inspection
+Hyperliquid,P24,https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data,Other official documentation,2,no,Pending source-by-claim inspection
+Hyperliquid,P24,https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data,Other official documentation,6,no,Pending source-by-claim inspection
+Hyperliquid,P28,https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/websocket,API/developer documentation,1,no,Pending source-by-claim inspection
+Hyperliquid,P28,https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits,API/developer documentation,2,no,Pending source-by-claim inspection
+Hyperliquid,P28,https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits,API/developer documentation,6,no,Pending source-by-claim inspection
+Hyperliquid,P29,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding,Fees/market mechanics,2,no,Pending source-by-claim inspection
+Hyperliquid,P29,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations,Risk/collateral documentation,3,no,Pending source-by-claim inspection
+Hyperliquid,P30,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,Fees/market mechanics,2,no,Pending source-by-claim inspection
+Hyperliquid,P31,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications,Other official documentation,1,no,Pending source-by-claim inspection
+Hyperliquid,P31,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications,Other official documentation,7,no,Pending source-by-claim inspection
+Hyperliquid,P32,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees,Fees/market mechanics,1,no,Pending source-by-claim inspection
+Hyperliquid,P32,https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations,Risk/collateral documentation,2,no,Pending source-by-claim inspection
+Lighter,P04,https://docs.lighter.xyz/,Other official documentation,3,no,Pending source-by-claim inspection
+Lighter,P25,https://docs.lighter.xyz/,Other official documentation,1,no,Pending source-by-claim inspection
+Lighter,P26,https://assets.lighter.xyz/whitepaper.pdf,Risk/collateral documentation,2,no,Pending source-by-claim inspection
+Lighter,P28,https://assets.lighter.xyz/whitepaper.pdf,Risk/collateral documentation,5,no,Pending source-by-claim inspection
+Lighter,P31,https://assets.lighter.xyz/whitepaper.pdf,Risk/collateral documentation,3,no,Pending source-by-claim inspection
+dYdX,P04,https://docs.dydx.exchange/concepts-limit-order-book-and-matching,Fees/market mechanics,6,no,Pending source-by-claim inspection
+dYdX,P08,https://help.dydx.trade/en/articles/166981-perpetual-order-types-on-dydx-chain,Other official documentation,2,no,Pending source-by-claim inspection
+dYdX,P12,https://help.dydx.trade/en/articles/166981-perpetual-order-types-on-dydx-chain,Other official documentation,2,no,Pending source-by-claim inspection
+dYdX,P18,https://help.dydx.trade/en/articles/166972-how-to-connect-your-wallet-and-start-trading-on-dydx-chain,Other official documentation,1,no,Pending source-by-claim inspection
+dYdX,P18,https://help.dydx.trade/en/articles/166972-how-to-connect-your-wallet-and-start-trading-on-dydx-chain,Other official documentation,2,no,Pending source-by-claim inspection
+dYdX,P20,https://docs.dydx.xyz/concepts/trading/margin,Risk/collateral documentation,4,no,Pending source-by-claim inspection
+dYdX,P22,https://dydx.exchange/2020.pdf,Other,3,no,Pending source-by-claim inspection
+dYdX,P23,https://help.dydx.trade/en/articles/166991-liquidations-on-dydx-chain,Risk/collateral documentation,3,no,Pending source-by-claim inspection
+dYdX,P23,https://help.dydx.trade/en/articles/166991-liquidations-on-dydx-chain,Risk/collateral documentation,6,no,Pending source-by-claim inspection
+dYdX,P24,https://docs.dydx.exchange/concepts-architecture/indexer,API/developer documentation,3,no,Pending source-by-claim inspection
+dYdX,P28,https://docs.dydx.exchange/concepts-architecture/indexer,API/developer documentation,4,no,Pending source-by-claim inspection
+dYdX,P31,https://docs.dydx.exchange/concepts-limit-order-book-and-matching,Fees/market mechanics,2,no,Pending source-by-claim inspection
+dYdX,P32,https://docs.dydx.exchange/concepts-architecture/indexer,API/developer documentation,3,no,Pending source-by-claim inspection
+Paradex,P10,https://docs.paradex.trade/,Fees/market mechanics,4,no,Pending source-by-claim inspection
+Paradex,P17,https://docs.paradex.trade/docs/accounts/wallet-overview,Other official documentation,2,no,Pending source-by-claim inspection
+Paradex,P18,https://docs.paradex.trade/docs/getting-started/bridges,Other official documentation,3,no,Pending source-by-claim inspection
+Paradex,P18,https://docs.paradex.trade/docs/getting-started/bridges,Other official documentation,6,no,Pending source-by-claim inspection
+Paradex,P28,https://docs.paradex.trade/api/general-information/rate-limits,API/developer documentation,3,no,Pending source-by-claim inspection
+Paradex,P28,https://docs.paradex.trade/trading/market-maker-protections,Other official documentation,7,no,Pending source-by-claim inspection
+Paradex,P31,https://docs.paradex.trade/trading/overview,Other official documentation,5,no,Pending source-by-claim inspection
+Ostium,P13,https://app.ostium.com/markets,Markets/product information,3,no,Pending source-by-claim inspection
+Ostium,P14,https://docs.ostium.com/traders/welcome,Other official documentation,2,no,Pending source-by-claim inspection
+Ostium,P14,https://docs.ostium.com/traders/reference/markets,Markets/product information,7,no,Pending source-by-claim inspection
+Ostium,P14,https://docs.ostium.com/traders/welcome,Other official documentation,8,no,Pending source-by-claim inspection
+Ostium,P15,https://ostium.com/blog/perpetual-futures-trade-perps-with-only-usdc-in-2026?tag=Crypto,Report/review/news,1,no,Pending source-by-claim inspection
+Ostium,P15,https://ostium.com/blog/crypto-forex-commodities-easiest-defi-access-2026?tag=Forex,Report/review/news,2,no,Pending source-by-claim inspection
+Ostium,P15,https://ostium-labs.gitbook.io/ostium-docs/getting-started/overview-technical,Other official documentation,5,no,Pending source-by-claim inspection
+Ostium,P15,https://ostium.com/blog/perpetual-futures-trade-perps-with-only-usdc-in-2026?tag=Crypto,Report/review/news,6,no,Pending source-by-claim inspection
+Ostium,P27,https://ostium-labs.gitbook.io/ostium-docs,Other official documentation,1,no,Pending source-by-claim inspection
+Ostium,P27,https://ostium-labs.gitbook.io/ostium-docs/getting-started/overview-technical,Other official documentation,5,no,Pending source-by-claim inspection
+Ostium,P27,https://ostium-labs.gitbook.io/ostium-docs,Other official documentation,6,no,Pending source-by-claim inspection

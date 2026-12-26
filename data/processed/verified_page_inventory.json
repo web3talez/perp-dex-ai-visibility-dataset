@@ -1,0 +1,242 @@
+[
+  {
+    "dex": "Hyperliquid",
+    "finding": "Trading fees and tier rules",
+    "content_category": "fees",
+    "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Hyperliquid",
+    "finding": "Developer API docs",
+    "content_category": "api",
+    "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Hyperliquid",
+    "finding": "Order types and trader docs",
+    "content_category": "orders",
+    "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "GMX",
+    "finding": "Fee, funding and borrowing breakdown",
+    "content_category": "fees",
+    "source_url": "https://docs.gmx.io/docs/trading/fees/",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "GMX",
+    "finding": "Security audits and bug bounty",
+    "content_category": "security",
+    "source_url": "https://docs.gmx.io/docs/security/",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "GMX",
+    "finding": "AI agent, API, traders and liquidity-provider sections",
+    "content_category": "docs architecture",
+    "source_url": "https://docs.gmx.io/",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "GMX",
+    "finding": "Machine-readable docs index and agent skills",
+    "content_category": "machine-readable docs",
+    "source_url": "https://docs.gmx.io/llms.txt",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Lighter",
+    "finding": "Docs introduction describes standard fees and verifiable matching",
+    "content_category": "docs introduction",
+    "source_url": "https://docs.lighter.xyz/",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Lighter",
+    "finding": "Whitepaper source surfaced in ChatGPT citations",
+    "content_category": "protocol paper",
+    "source_url": "https://assets.lighter.xyz/whitepaper.pdf",
+    "verification_level": "official paper URL observed, not audited PDF",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Aster",
+    "finding": "Perpetual trading fee rates",
+    "content_category": "fees",
+    "source_url": "https://docs.asterdex.com/trading/perpetuals/fees-and-specs/fees",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Aster",
+    "finding": "Margin collateral modes and ratios",
+    "content_category": "collateral",
+    "source_url": "https://docs.asterdex.com/trading/perpetuals/single-asset-mode-and-multi-asset-mode",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Aster",
+    "finding": "Protocol overview, differentiated modes and markets",
+    "content_category": "positioning",
+    "source_url": "https://docs.asterdex.com/",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "dYdX",
+    "finding": "Chain and developer docs",
+    "content_category": "protocol documentation",
+    "source_url": "https://docs.dydx.exchange/",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "dYdX",
+    "finding": "Order types on dYdX Chain",
+    "content_category": "orders",
+    "source_url": "https://help.dydx.trade/en/articles/166981-perpetual-order-types-on-dydx-chain",
+    "verification_level": "official help center",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Variational",
+    "finding": "Omni spread-based zero-fee economics",
+    "content_category": "fees",
+    "source_url": "https://docs.variational.io/omni/trading/fees",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Variational",
+    "finding": "Liquidation mechanism and penalty",
+    "content_category": "risk",
+    "source_url": "https://docs.variational.io/omni/trading/liquidation",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Variational",
+    "finding": "Cross-asset marketing and clear differentiators",
+    "content_category": "positioning",
+    "source_url": "https://www.variational.io/en",
+    "verification_level": "official homepage",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Drift",
+    "finding": "Public homepage links docs, developer SDKs, audits",
+    "content_category": "homepage info architecture",
+    "source_url": "https://www.drift.trade/",
+    "verification_level": "official homepage",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Drift",
+    "finding": "Advanced order types educational page",
+    "content_category": "orders",
+    "source_url": "https://www.drift.trade/learn/order-types",
+    "verification_level": "official guide",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Paradex",
+    "finding": "Fee tiers for retail vs professional traders",
+    "content_category": "fees",
+    "source_url": "https://docs.paradex.trade/trading/trading-fees",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Paradex",
+    "finding": "Trading features and advanced orders",
+    "content_category": "products",
+    "source_url": "https://docs.paradex.trade/trading/overview",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Paradex",
+    "finding": "Docs sections include security, CLI, SDK, MCP",
+    "content_category": "docs architecture",
+    "source_url": "https://docs.paradex.trade/",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Ostium",
+    "finding": "Welcome page with market and builder links",
+    "content_category": "positioning",
+    "source_url": "https://docs.ostium.com/traders/welcome",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Ostium",
+    "finding": "Machine-readable docs index with fees, markets, audits, API",
+    "content_category": "machine-readable docs",
+    "source_url": "https://docs.ostium.com/llms.txt",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "GRVT",
+    "finding": "Official mainnet link and help center index",
+    "content_category": "onboarding",
+    "source_url": "https://help.grvt.io/en/articles/9588408-getting-started",
+    "verification_level": "official help center",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "GRVT",
+    "finding": "Margin calculation methodology",
+    "content_category": "risk",
+    "source_url": "https://help.grvt.io/en/articles/10255049-what-are-the-margin-requirements-on-grvt",
+    "verification_level": "official help center",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "GRVT",
+    "finding": "Public market data API",
+    "content_category": "api",
+    "source_url": "https://api-docs.grvt.io/market_data_api/",
+    "verification_level": "official API documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "edgeX",
+    "finding": "Published homepage features and capabilities",
+    "content_category": "positioning",
+    "source_url": "https://pro.edgex.exchange/en-US/home",
+    "verification_level": "official website",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "edgeX",
+    "finding": "Public product integration announcement",
+    "content_category": "updates",
+    "source_url": "https://pro.edgex.exchange/en-US/news/article/edgex-goes-live-on-arc-mainnet",
+    "verification_level": "official announcement",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  },
+  {
+    "dex": "Pacifica",
+    "finding": "Index lists audit, market makers, security and trading specifications",
+    "content_category": "docs architecture",
+    "source_url": "https://docs.pacifica.fi/",
+    "verification_level": "official documentation",
+    "claim_type": "Website documentation/architecture; first-party claims are not independently verified"
+  }
+]

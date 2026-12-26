@@ -1,0 +1,6 @@
+prompt_id,name,type,note
+P13,TradeXYZ,HIP-3 market operator,Explicitly identified on Hyperliquid. Separate deployer from parent exchange.
+P14,TradeXYZ,HIP-3 market operator,Commodity selection via trade[XYZ] rather than Hyperliquid core markets.
+P14,SilkDEX,DEX/frontend powered by Orderly,The candidate labels listed Orderly (infrastructure) instead of SilkDEX.
+P19,HyENA,HIP-3 venue,USDe collateral; not automatic feature of all Hyperliquid perps.
+P27,TradeXYZ,HIP-3 market operator,Recommended RWA operator; parent Hyperliquid should not be scored as separate RWA recommendation.

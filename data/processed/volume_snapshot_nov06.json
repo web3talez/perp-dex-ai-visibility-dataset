@@ -1,0 +1,98 @@
+[
+  {
+    "dex": "Hyperliquid",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "243465000000",
+    "open_interest_usd": "7407000000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Protocol-level; investigate HIP-3/operator boundaries"
+  },
+  {
+    "dex": "Aster",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "48760000000",
+    "open_interest_usd": "1371000000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Reported volume may include incentive-driven activity"
+  },
+  {
+    "dex": "Variational",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "72090000000",
+    "open_interest_usd": "848780000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Reported volume; no normalized 24h value on table"
+  },
+  {
+    "dex": "Lighter",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "77109000000",
+    "open_interest_usd": "684850000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Reported volume exceeds normalized 24h volume in snapshot"
+  },
+  {
+    "dex": "GRVT",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "15232000000",
+    "open_interest_usd": "403480000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Reported volume"
+  },
+  {
+    "dex": "GMX",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "24218000000",
+    "open_interest_usd": "236770000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Strong 7-day growth, 30-day volume still comparable at published aggregate"
+  },
+  {
+    "dex": "edgeX",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "18994000000",
+    "open_interest_usd": "159530000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Reported volume"
+  },
+  {
+    "dex": "Pacifica",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "11165000000",
+    "open_interest_usd": "56530000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Reported volume"
+  },
+  {
+    "dex": "dYdX",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "1151000000",
+    "open_interest_usd": "43550000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Protocol-wide listing; confirm chain/product naming"
+  },
+  {
+    "dex": "Paradex",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "294530000",
+    "open_interest_usd": "12460000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Reported volume"
+  },
+  {
+    "dex": "Ostium",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "118020000",
+    "open_interest_usd": "8640000",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Reported volume"
+  },
+  {
+    "dex": "Drift",
+    "date_utc": "2026-11-06",
+    "reported_volume_30d_usd": "1300000",
+    "open_interest_usd": "111878",
+    "source_url": "https://defillama.com/perps?groupBy=Monthly",
+    "data_quality_note": "Coverage likely incomplete/adapter anomaly; EXCLUDE from primary rank test"
+  }
+]

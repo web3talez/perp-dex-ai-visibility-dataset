@@ -1,0 +1,24 @@
+dex,root,seed,robots_status,our_audit_bot_allowed,gptbot_allowed,oai_searchbot_allowed,sitemap_directives
+Hyperliquid,https://hyperliquid.xyz,https://hyperliquid.xyz/,200,True,True,True,
+Hyperliquid,https://hyperliquid.gitbook.io,https://hyperliquid.gitbook.io/hyperliquid-docs,200,True,True,True,https://hyperliquid.gitbook.io/hyperliquid-docs/sitemap.xml
+GMX,https://gmx.io,https://gmx.io/,200,True,True,True,
+GMX,https://docs.gmx.io,https://docs.gmx.io/,404 (no robots file),True,True,True,
+dYdX,https://dydx.trade,https://dydx.trade/,404 (no robots file),True,True,True,
+dYdX,https://docs.dydx.exchange,https://docs.dydx.exchange/,404 (no robots file),True,True,True,
+Lighter,https://lighter.exchange,https://lighter.exchange/,200,True,False,True,
+Lighter,https://docs.lighter.xyz,https://docs.lighter.xyz/,200,True,True,True,https://docs.lighter.xyz/sitemap.xml
+Aster,https://www.asterdex.com,https://www.asterdex.com/en,200,True,True,True,
+Aster,https://docs.asterdex.com,https://docs.asterdex.com/,200,True,True,True,https://docs.asterdex.com/sitemap.xml
+Variational,https://www.variational.io,https://www.variational.io/en,200,True,True,True,https://www.variational.io/sitemap.xml
+Variational,https://docs.variational.io,https://docs.variational.io/,200,True,True,True,https://docs.variational.io/sitemap.xml
+Drift,https://www.drift.trade,https://www.drift.trade/,200,True,True,True,https://www.drift.trade/sitemap.xml
+Drift,https://docs.drift.trade,https://docs.drift.trade/,200,True,True,True,https://docs.velocity.exchange/sitemap.xml
+Paradex,https://www.paradex.trade,https://www.paradex.trade/,200,True,True,True,https://www.paradex.trade/sitemap.xml | https://www.paradex.trade/sitemap.xml
+Paradex,https://docs.paradex.trade,https://docs.paradex.trade/,200,True,True,True,https://docs.paradex.trade/sitemap.xml
+Ostium,https://www.ostium.com,https://www.ostium.com/,200,True,True,True,https://ostium.com/sitemap.xml
+Ostium,https://docs.ostium.com,https://docs.ostium.com/traders/welcome,200,True,True,True,https://docs.ostium.com/sitemap.xml
+GRVT,https://grvt.io,https://grvt.io/,200,True,True,True,https://grvt.io/sitemap.xml
+GRVT,https://help.grvt.io,https://help.grvt.io/en/articles/9588408-getting-started,200,True,True,True,https://help.grvt.io/sitemap.xml
+edgeX,https://pro.edgex.exchange,https://pro.edgex.exchange/en-US/home,200,True,True,True,https://pro.edgex.exchange/sitemap.xml
+Pacifica,https://www.pacifica.fi,https://www.pacifica.fi/,200,True,True,True,https://pacifica.fi/sitemap.xml
+Pacifica,https://docs.pacifica.fi,https://docs.pacifica.fi/,200,True,True,True,https://docs.pacifica.fi/sitemap.xml

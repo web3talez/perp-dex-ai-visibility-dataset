@@ -1,0 +1,32 @@
+[
+  {
+    "prompt_id": "P13",
+    "name": "TradeXYZ",
+    "type": "HIP-3 market operator",
+    "note": "Explicitly identified on Hyperliquid. Separate deployer from parent exchange."
+  },
+  {
+    "prompt_id": "P14",
+    "name": "TradeXYZ",
+    "type": "HIP-3 market operator",
+    "note": "Commodity selection via trade[XYZ] rather than Hyperliquid core markets."
+  },
+  {
+    "prompt_id": "P14",
+    "name": "SilkDEX",
+    "type": "DEX/frontend powered by Orderly",
+    "note": "The candidate labels listed Orderly (infrastructure) instead of SilkDEX."
+  },
+  {
+    "prompt_id": "P19",
+    "name": "HyENA",
+    "type": "HIP-3 venue",
+    "note": "USDe collateral; not automatic feature of all Hyperliquid perps."
+  },
+  {
+    "prompt_id": "P27",
+    "name": "TradeXYZ",
+    "type": "HIP-3 market operator",
+    "note": "Recommended RWA operator; parent Hyperliquid should not be scored as separate RWA recommendation."
+  }
+]

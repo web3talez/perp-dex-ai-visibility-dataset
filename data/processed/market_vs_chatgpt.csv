@@ -1,0 +1,13 @@
+dex,market_snapshot_date_utc,ai_test_date,reported_volume_30d_usd,open_interest_usd,substantive_appearances_32,explicit_shortlist_32,first_party_citation_occurrences,volume_rank_desc,shortlist_rank_desc,comparable_in_primary,source_url,data_quality_note
+Hyperliquid,2026-11-06,2026-11-07,243465000000,7407000000,24,16,33,1,1,True,https://defillama.com/perps?groupBy=Monthly,Protocol-level; investigate HIP-3/operator boundaries
+Aster,2026-11-06,2026-11-07,48760000000,1371000000,8,5,3,4,5,True,https://defillama.com/perps?groupBy=Monthly,Reported volume may include incentive-driven activity
+Variational,2026-11-06,2026-11-07,72090000000,848780000,6,4,6,3,6,True,https://defillama.com/perps?groupBy=Monthly,Reported volume; no normalized 24h value on table
+Lighter,2026-11-06,2026-11-07,77109000000,684850000,11,10,5,2,2,True,https://defillama.com/perps?groupBy=Monthly,Reported volume exceeds normalized 24h volume in snapshot
+GRVT,2026-11-06,2026-11-07,15232000000,403480000,4,3,2,7,7,True,https://defillama.com/perps?groupBy=Monthly,Reported volume
+GMX,2026-11-06,2026-11-07,24218000000,236770000,13,6,18,5,4,True,https://defillama.com/perps?groupBy=Monthly,"Strong 7-day growth, 30-day volume still comparable at published aggregate"
+edgeX,2026-11-06,2026-11-07,18994000000,159530000,3,2,1,6,8,True,https://defillama.com/perps?groupBy=Monthly,Reported volume
+Pacifica,2026-11-06,2026-11-07,11165000000,56530000,2,2,2,8,8,True,https://defillama.com/perps?groupBy=Monthly,Reported volume
+dYdX,2026-11-06,2026-11-07,1151000000,43550000,14,9,13,9,3,True,https://defillama.com/perps?groupBy=Monthly,Protocol-wide listing; confirm chain/product naming
+Paradex,2026-11-06,2026-11-07,294530000,12460000,6,5,7,10,5,True,https://defillama.com/perps?groupBy=Monthly,Reported volume
+Ostium,2026-11-06,2026-11-07,118020000,8640000,4,4,11,11,6,True,https://defillama.com/perps?groupBy=Monthly,Reported volume
+Drift,2026-11-06,2026-11-07,1300000,111878,6,3,6,12,7,False,https://defillama.com/perps?groupBy=Monthly,Coverage likely incomplete/adapter anomaly; EXCLUDE from primary rank test

@@ -1,0 +1,200 @@
+[
+  {
+    "source_id": "SRC01",
+    "exchange": "Hyperliquid",
+    "source_type": "Official protocol docs",
+    "publication_or_event_date": "2023-11-01",
+    "topic": "Points program phases",
+    "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/points",
+    "verified_statement": "Nov 1 2023 points launch; May 29 2024 second phase; ended Nov 2024",
+    "provenance": "Primary",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC02",
+    "exchange": "Hyperliquid",
+    "source_type": "Established independent media",
+    "publication_or_event_date": "2024-11-29",
+    "topic": "Genesis and airdrop",
+    "url": "https://www.theblock.co/news/markets/2024-11-29-hyperliquid-airdrops-over-1-2-billion-worth-of-tokens-to-users-as-hype-crosses-4-billion-fdv-328769",
+    "verified_statement": "310M HYPE distributed via 2024 genesis event",
+    "provenance": "Independent",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC03",
+    "exchange": "Hyperliquid",
+    "source_type": "Official docs",
+    "publication_or_event_date": "2026-11-07",
+    "topic": "Trading-fee, volume tier and referral rules",
+    "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+    "verified_statement": "Volume tiers; maker rebates; referral rewards; HIP-3 configuration",
+    "provenance": "Primary live docs",
+    "directly_cited_in_32_responses": "yes"
+  },
+  {
+    "source_id": "SRC04",
+    "exchange": "Hyperliquid",
+    "source_type": "Institutional research",
+    "publication_or_event_date": "2026-03-05",
+    "topic": "HIP-3 and open-interest analysis",
+    "url": "https://www.coinbase.com/institutional/research-insights/research/market-intelligence/hyperliquid-not-just-crypto",
+    "verified_statement": "Independent interpretation: OI more durable than headline volume share",
+    "provenance": "Independent",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC05",
+    "exchange": "Lighter",
+    "source_type": "Official product changelog",
+    "publication_or_event_date": "2025-10-01",
+    "topic": "Public mainnet launch",
+    "url": "https://lighter.exchange/changelog",
+    "verified_statement": "v2.0.0 launched public mainnet Oct 1, 2025",
+    "provenance": "Primary changelog",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC06",
+    "exchange": "Lighter",
+    "source_type": "Official product changelog",
+    "publication_or_event_date": "2025-10-09",
+    "topic": "Competition added",
+    "url": "https://lighter.exchange/changelog",
+    "verified_statement": "v2.0.8 added new competition Oct 9, 2025; no results quantified",
+    "provenance": "Primary changelog",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC07",
+    "exchange": "Lighter",
+    "source_type": "Official product changelog",
+    "publication_or_event_date": "2026-09-23",
+    "topic": "Guild and referral community features",
+    "url": "https://lighter.exchange/changelog",
+    "verified_statement": "v6.0.46 added guild membership and rankings; referral prompts",
+    "provenance": "Primary changelog",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC08",
+    "exchange": "Lighter",
+    "source_type": "Official documentation",
+    "publication_or_event_date": "2026-11-07",
+    "topic": "Zero-fee Standard trading",
+    "url": "https://docs.lighter.xyz/",
+    "verified_statement": "Public product documentation explains no trading commission for Standard accounts",
+    "provenance": "Primary live docs",
+    "directly_cited_in_32_responses": "yes"
+  },
+  {
+    "source_id": "SRC09",
+    "exchange": "dYdX",
+    "source_type": "Official foundation",
+    "publication_or_event_date": "2025-08-14",
+    "topic": "Surge Season 4 retrospective",
+    "url": "https://www.dydx.foundation/blog/a-look-back-at-dydx-surge-season-4-building-momentum-for-bigger-rewards-ahead",
+    "verified_statement": "Foundation reports $1.50M in rewards; $7.7B season volume; 1,969 reward recipients",
+    "provenance": "Primary self-reported",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC10",
+    "exchange": "dYdX",
+    "source_type": "Official foundation",
+    "publication_or_event_date": "2025-07-31",
+    "topic": "Surge Season 5 launch",
+    "url": "https://www.dydx.foundation/blog/surge-season-5-launches-on-dydx-with-3m-in-monthly-trading-rewards-and-a-simplified-structure",
+    "verified_statement": "$3M monthly DYDX pool from Aug 1 2025; 75% based on fees, 25% frontend",
+    "provenance": "Primary self-reported",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC11",
+    "exchange": "dYdX",
+    "source_type": "Official foundation",
+    "publication_or_event_date": "2026-01-14",
+    "topic": "2025 ecosystem year review",
+    "url": "https://www.dydx.foundation/blog/dydx-ecosystem-annual-report-2025",
+    "verified_statement": "Expanded distribution through CoinRoutes, CCXT, Foxify; volumes reported across protocol versions",
+    "provenance": "Primary self-reported",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC12",
+    "exchange": "Paradex",
+    "source_type": "Official documentation",
+    "publication_or_event_date": "2026-02-01",
+    "topic": "XP Season 3 launch",
+    "url": "https://docs.paradex.trade/docs/xp-referrals/xp",
+    "verified_statement": "4M XP distributed weekly from Feb 1, 2026; rewards activity",
+    "provenance": "Primary",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC13",
+    "exchange": "Paradex",
+    "source_type": "Official documentation",
+    "publication_or_event_date": "2025-10-08",
+    "topic": "Token-aligned affiliate campaign",
+    "url": "https://docs.paradex.trade/docs/xp-referrals/affiliate-referrals",
+    "verified_statement": "TAP Oct 8 2025-Apr 21 2026; 1% DIME supply pool; qualification and referrals",
+    "provenance": "Primary",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC14",
+    "exchange": "Ostium",
+    "source_type": "Official blog",
+    "publication_or_event_date": "2025-03-31",
+    "topic": "Points program launch",
+    "url": "https://www.ostium.com/blog/introducing-the-ostium-points-program",
+    "verified_statement": "Activity-based points for trading volume, referrals and LPs",
+    "provenance": "Primary",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC15",
+    "exchange": "Ostium",
+    "source_type": "Official blog update",
+    "publication_or_event_date": "2026-03-28",
+    "topic": "Points Season 2 Boost Windows",
+    "url": "https://www.ostium.com/blog/introducing-the-ostium-points-program",
+    "verified_statement": "2x points and 50% fee discounts on select assets; edited same source",
+    "provenance": "Primary",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC16",
+    "exchange": "Ostium",
+    "source_type": "Official blog",
+    "publication_or_event_date": "2026-04-03",
+    "topic": "Educational RWA content",
+    "url": "https://www.ostium.com/blog/real-world-assets-as-perps-what-you-can-trade-in-2026",
+    "verified_statement": "Indexed editorial page describing RWA markets and differences vs tokenized ownership",
+    "provenance": "Primary",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC17",
+    "exchange": "Multi-DEX",
+    "source_type": "CoinGecko research",
+    "publication_or_event_date": "2026-05-21",
+    "topic": "Independent sector study",
+    "url": "https://www.coingecko.com/research/publications/state-of-crypto-perpetuals-report-2026",
+    "verified_statement": "Highlights rapid volume expansion and the role of incentives / points in new DEX growth",
+    "provenance": "Independent",
+    "directly_cited_in_32_responses": "no"
+  },
+  {
+    "source_id": "SRC18",
+    "exchange": "Multi-DEX",
+    "source_type": "CoinGecko research",
+    "publication_or_event_date": "2026 (exact day unverified)",
+    "topic": "2025 exchange volume review",
+    "url": "https://www.coingecko.com/research/publications/2025-annual-crypto-report",
+    "verified_statement": "Identifies incentive and airdrop farming as a contributor to reported perps volume",
+    "provenance": "Independent",
+    "directly_cited_in_32_responses": "no"
+  }
+]

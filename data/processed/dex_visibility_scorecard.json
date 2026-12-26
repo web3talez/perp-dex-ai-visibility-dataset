@@ -1,0 +1,182 @@
+[
+  {
+    "dex": "Hyperliquid",
+    "substantive_answer_count": "24",
+    "explicit_shortlist_count": "16",
+    "total_name_candidate_mentions": "29",
+    "official_source_citation_occurrences": "33",
+    "distinct_prompts_citing_owned_sources": "18",
+    "not_endorsed_comparison_or_context": "5",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "dYdX",
+    "substantive_answer_count": "14",
+    "explicit_shortlist_count": "9",
+    "total_name_candidate_mentions": "15",
+    "official_source_citation_occurrences": "13",
+    "distinct_prompts_citing_owned_sources": "11",
+    "not_endorsed_comparison_or_context": "1",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "GMX",
+    "substantive_answer_count": "13",
+    "explicit_shortlist_count": "6",
+    "total_name_candidate_mentions": "14",
+    "official_source_citation_occurrences": "18",
+    "distinct_prompts_citing_owned_sources": "11",
+    "not_endorsed_comparison_or_context": "1",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Lighter",
+    "substantive_answer_count": "11",
+    "explicit_shortlist_count": "10",
+    "total_name_candidate_mentions": "11",
+    "official_source_citation_occurrences": "5",
+    "distinct_prompts_citing_owned_sources": "5",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Aster",
+    "substantive_answer_count": "8",
+    "explicit_shortlist_count": "5",
+    "total_name_candidate_mentions": "9",
+    "official_source_citation_occurrences": "3",
+    "distinct_prompts_citing_owned_sources": "3",
+    "not_endorsed_comparison_or_context": "1",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Paradex",
+    "substantive_answer_count": "6",
+    "explicit_shortlist_count": "5",
+    "total_name_candidate_mentions": "6",
+    "official_source_citation_occurrences": "7",
+    "distinct_prompts_citing_owned_sources": "5",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Variational",
+    "substantive_answer_count": "6",
+    "explicit_shortlist_count": "4",
+    "total_name_candidate_mentions": "7",
+    "official_source_citation_occurrences": "6",
+    "distinct_prompts_citing_owned_sources": "4",
+    "not_endorsed_comparison_or_context": "1",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Drift",
+    "substantive_answer_count": "6",
+    "explicit_shortlist_count": "3",
+    "total_name_candidate_mentions": "6",
+    "official_source_citation_occurrences": "6",
+    "distinct_prompts_citing_owned_sources": "5",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Gains Network",
+    "substantive_answer_count": "5",
+    "explicit_shortlist_count": "5",
+    "total_name_candidate_mentions": "5",
+    "official_source_citation_occurrences": "4",
+    "distinct_prompts_citing_owned_sources": "4",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Ostium",
+    "substantive_answer_count": "4",
+    "explicit_shortlist_count": "4",
+    "total_name_candidate_mentions": "4",
+    "official_source_citation_occurrences": "11",
+    "distinct_prompts_citing_owned_sources": "4",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "GRVT",
+    "substantive_answer_count": "4",
+    "explicit_shortlist_count": "3",
+    "total_name_candidate_mentions": "4",
+    "official_source_citation_occurrences": "2",
+    "distinct_prompts_citing_owned_sources": "2",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Avantis",
+    "substantive_answer_count": "3",
+    "explicit_shortlist_count": "3",
+    "total_name_candidate_mentions": "3",
+    "official_source_citation_occurrences": "3",
+    "distinct_prompts_citing_owned_sources": "3",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "edgeX",
+    "substantive_answer_count": "3",
+    "explicit_shortlist_count": "2",
+    "total_name_candidate_mentions": "4",
+    "official_source_citation_occurrences": "1",
+    "distinct_prompts_citing_owned_sources": "1",
+    "not_endorsed_comparison_or_context": "1",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Extended",
+    "substantive_answer_count": "2",
+    "explicit_shortlist_count": "2",
+    "total_name_candidate_mentions": "3",
+    "official_source_citation_occurrences": "3",
+    "distinct_prompts_citing_owned_sources": "2",
+    "not_endorsed_comparison_or_context": "1",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Pacifica",
+    "substantive_answer_count": "2",
+    "explicit_shortlist_count": "2",
+    "total_name_candidate_mentions": "2",
+    "official_source_citation_occurrences": "2",
+    "distinct_prompts_citing_owned_sources": "2",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Jupiter Perps",
+    "substantive_answer_count": "2",
+    "explicit_shortlist_count": "1",
+    "total_name_candidate_mentions": "2",
+    "official_source_citation_occurrences": "2",
+    "distinct_prompts_citing_owned_sources": "1",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "QFEX",
+    "substantive_answer_count": "1",
+    "explicit_shortlist_count": "0",
+    "total_name_candidate_mentions": "1",
+    "official_source_citation_occurrences": "0",
+    "distinct_prompts_citing_owned_sources": "0",
+    "not_endorsed_comparison_or_context": "0",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  },
+  {
+    "dex": "Orderly",
+    "substantive_answer_count": "0",
+    "explicit_shortlist_count": "0",
+    "total_name_candidate_mentions": "1",
+    "official_source_citation_occurrences": "0",
+    "distinct_prompts_citing_owned_sources": "0",
+    "not_endorsed_comparison_or_context": "1",
+    "note": "Answer frequency is NOT trading recommendation probability; intent varies by prompt."
+  }
+]

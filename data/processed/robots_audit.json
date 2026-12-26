@@ -1,0 +1,232 @@
+[
+  {
+    "dex": "Hyperliquid",
+    "root": "https://hyperliquid.xyz",
+    "seed": "https://hyperliquid.xyz/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": ""
+  },
+  {
+    "dex": "Hyperliquid",
+    "root": "https://hyperliquid.gitbook.io",
+    "seed": "https://hyperliquid.gitbook.io/hyperliquid-docs",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://hyperliquid.gitbook.io/hyperliquid-docs/sitemap.xml"
+  },
+  {
+    "dex": "GMX",
+    "root": "https://gmx.io",
+    "seed": "https://gmx.io/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": ""
+  },
+  {
+    "dex": "GMX",
+    "root": "https://docs.gmx.io",
+    "seed": "https://docs.gmx.io/",
+    "robots_status": "404 (no robots file)",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": ""
+  },
+  {
+    "dex": "dYdX",
+    "root": "https://dydx.trade",
+    "seed": "https://dydx.trade/",
+    "robots_status": "404 (no robots file)",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": ""
+  },
+  {
+    "dex": "dYdX",
+    "root": "https://docs.dydx.exchange",
+    "seed": "https://docs.dydx.exchange/",
+    "robots_status": "404 (no robots file)",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": ""
+  },
+  {
+    "dex": "Lighter",
+    "root": "https://lighter.exchange",
+    "seed": "https://lighter.exchange/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "False",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": ""
+  },
+  {
+    "dex": "Lighter",
+    "root": "https://docs.lighter.xyz",
+    "seed": "https://docs.lighter.xyz/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://docs.lighter.xyz/sitemap.xml"
+  },
+  {
+    "dex": "Aster",
+    "root": "https://www.asterdex.com",
+    "seed": "https://www.asterdex.com/en",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": ""
+  },
+  {
+    "dex": "Aster",
+    "root": "https://docs.asterdex.com",
+    "seed": "https://docs.asterdex.com/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://docs.asterdex.com/sitemap.xml"
+  },
+  {
+    "dex": "Variational",
+    "root": "https://www.variational.io",
+    "seed": "https://www.variational.io/en",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://www.variational.io/sitemap.xml"
+  },
+  {
+    "dex": "Variational",
+    "root": "https://docs.variational.io",
+    "seed": "https://docs.variational.io/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://docs.variational.io/sitemap.xml"
+  },
+  {
+    "dex": "Drift",
+    "root": "https://www.drift.trade",
+    "seed": "https://www.drift.trade/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://www.drift.trade/sitemap.xml"
+  },
+  {
+    "dex": "Drift",
+    "root": "https://docs.drift.trade",
+    "seed": "https://docs.drift.trade/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://docs.velocity.exchange/sitemap.xml"
+  },
+  {
+    "dex": "Paradex",
+    "root": "https://www.paradex.trade",
+    "seed": "https://www.paradex.trade/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://www.paradex.trade/sitemap.xml | https://www.paradex.trade/sitemap.xml"
+  },
+  {
+    "dex": "Paradex",
+    "root": "https://docs.paradex.trade",
+    "seed": "https://docs.paradex.trade/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://docs.paradex.trade/sitemap.xml"
+  },
+  {
+    "dex": "Ostium",
+    "root": "https://www.ostium.com",
+    "seed": "https://www.ostium.com/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://ostium.com/sitemap.xml"
+  },
+  {
+    "dex": "Ostium",
+    "root": "https://docs.ostium.com",
+    "seed": "https://docs.ostium.com/traders/welcome",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://docs.ostium.com/sitemap.xml"
+  },
+  {
+    "dex": "GRVT",
+    "root": "https://grvt.io",
+    "seed": "https://grvt.io/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://grvt.io/sitemap.xml"
+  },
+  {
+    "dex": "GRVT",
+    "root": "https://help.grvt.io",
+    "seed": "https://help.grvt.io/en/articles/9588408-getting-started",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://help.grvt.io/sitemap.xml"
+  },
+  {
+    "dex": "edgeX",
+    "root": "https://pro.edgex.exchange",
+    "seed": "https://pro.edgex.exchange/en-US/home",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://pro.edgex.exchange/sitemap.xml"
+  },
+  {
+    "dex": "Pacifica",
+    "root": "https://www.pacifica.fi",
+    "seed": "https://www.pacifica.fi/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://pacifica.fi/sitemap.xml"
+  },
+  {
+    "dex": "Pacifica",
+    "root": "https://docs.pacifica.fi",
+    "seed": "https://docs.pacifica.fi/",
+    "robots_status": "200",
+    "our_audit_bot_allowed": "True",
+    "gptbot_allowed": "True",
+    "oai_searchbot_allowed": "True",
+    "sitemap_directives": "https://docs.pacifica.fi/sitemap.xml"
+  }
+]

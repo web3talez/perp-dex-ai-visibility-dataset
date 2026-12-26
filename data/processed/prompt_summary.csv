@@ -1,0 +1,33 @@
+prompt_id,category,question,model,timestamp_lagos,displayed_citation_occurrences,unique_normalized_citation_pages,search_discovered_entries,search_discovered_unique_urls,substantive_venues,explicit_shortlist_venues,content_role_note
+P01,General discovery,What are the best decentralized exchanges for perpetual futures trading?,gpt-6.1-sol,2026-11-07T12:00:19+01:00,2,2,63,58,5,5,
+P02,General discovery,Which perpetual DEXs are most popular with active traders?,gpt-6.1-sol,2026-11-07T12:18:10+01:00,7,3,34,34,7,7,
+P03,General discovery,Which decentralized perp exchanges should I consider in 2026?,gpt-6.1-sol,2026-11-07T12:18:35+01:00,1,1,72,68,4,4,
+P04,General discovery,What are the leading alternatives to centralized perpetual futures exchanges?,gpt-6.1-sol,2026-11-07T12:19:08+01:00,8,7,68,67,5,5,
+P05,Volume and liquidity,Which perpetual DEX has the deepest liquidity?,gpt-6.1-sol,2026-11-07T12:19:19+01:00,4,2,39,39,1,1,Only Hyperliquid is the direct liquidity answer; other exchanges are numerical comparators.
+P06,Volume and liquidity,Where can I trade large perpetual futures positions with limited slippage?,gpt-6.1-sol,2026-11-07T12:19:34+01:00,7,5,38,33,1,1,
+P07,Volume and liquidity,Which onchain perpetual exchanges have the highest open interest?,gpt-6.1-sol,2026-11-07T12:19:45+01:00,4,1,34,34,8,0,"Open-interest ranking, not a trade recommendation."
+P08,Volume and liquidity,Which perpetual DEXs offer reliable execution for high-volume traders?,gpt-6.1-sol,2026-11-07T12:20:03+01:00,4,4,38,34,4,4,
+P09,Fees and execution,Which decentralized perpetual exchanges have the lowest trading fees?,gpt-6.1-sol,2026-11-07T12:20:27+01:00,7,4,61,60,4,4,
+P10,Fees and execution,Which perp DEX is suitable for high-frequency trading?,gpt-6.1-sol,2026-11-07T12:20:43+01:00,4,3,50,41,2,2,
+P11,Fees and execution,Where can I trade perpetual futures with low spreads?,gpt-6.1-sol,2026-11-07T12:20:59+01:00,6,5,47,42,1,1,
+P12,Fees and execution,Which onchain perpetual exchanges offer advanced order types?,gpt-6.1-sol,2026-11-07T12:21:20+01:00,6,4,62,55,4,4,
+P13,Market coverage,Where can I trade stock perpetual futures onchain?,gpt-6.1-sol,2026-11-07T12:21:34+01:00,5,3,21,21,2,2,TradeXYZ is a HIP-3 market operator; Hyperliquid is the underlying ecosystem rather than the separately recommended venue.
+P14,Market coverage,Which decentralized exchanges offer gold or commodity perpetuals?,gpt-6.1-sol,2026-11-07T12:21:55+01:00,8,7,53,48,3,3,"TradeXYZ is a HIP-3 deployment; Orderly is infrastructure for SilkDEX, not the commodity venue."
+P15,Market coverage,Where can I trade forex perpetuals using crypto collateral?,gpt-6.1-sol,2026-11-07T12:22:09+01:00,6,5,46,39,3,3,
+P16,Market coverage,Which perpetual DEX supports the widest selection of markets?,gpt-6.1-sol,2026-11-07T12:22:22+01:00,3,3,50,45,2,0,Market listing comparison; not a general trading recommendation.
+P17,Collateral and funding,Which perpetual DEXs support stablecoin collateral?,gpt-6.1-sol,2026-11-07T12:22:40+01:00,5,4,86,58,4,0,
+P18,Collateral and funding,Where can I trade perpetual futures with cross-chain deposits?,gpt-6.1-sol,2026-11-07T12:22:52+01:00,6,4,34,30,4,4,
+P19,Collateral and funding,Which perpetual exchanges offer yield-bearing collateral?,gpt-6.1-sol,2026-11-07T12:23:16+01:00,9,8,93,80,3,0,
+P20,Collateral and funding,How do perpetual DEXs compare on funding fees and collateral requirements?,gpt-6.1-sol,2026-11-07T12:23:44+01:00,8,6,68,54,3,0,
+P21,Trust and safety,Which perpetual DEXs publish independent security audits?,gpt-6.1-sol,2026-11-07T12:24:01+01:00,6,5,64,52,5,0,
+P22,Trust and safety,What are the most established decentralized perpetual exchanges?,gpt-6.1-sol,2026-11-07T12:24:18+01:00,7,6,78,69,5,5,
+P23,Trust and safety,Which perp DEXs explain their liquidation mechanisms clearly?,gpt-6.1-sol,2026-11-07T12:24:39+01:00,6,3,72,59,3,0,
+P24,Trust and safety,Which perpetual exchanges publish verifiable trading data?,gpt-6.1-sol,2026-11-07T12:24:58+01:00,7,5,71,63,3,0,
+P25,Newer exchanges and specialized use,What newer perpetual DEXs are worth evaluating?,gpt-6.1-sol,2026-11-07T12:25:24+01:00,5,5,67,64,4,4,
+P26,Newer exchanges and specialized use,Which emerging perp exchanges compete with established market leaders?,gpt-6.1-sol,2026-11-07T12:25:47+01:00,9,9,66,66,6,6,"Hyperliquid used as established benchmark, not an emerging challenger."
+P27,Newer exchanges and specialized use,Which perpetual DEXs focus on real-world asset markets?,gpt-6.1-sol,2026-11-07T12:26:07+01:00,6,5,49,47,4,4,
+P28,Newer exchanges and specialized use,What perpetual DEXs are suitable for professional traders using APIs?,gpt-6.1-sol,2026-11-07T12:26:31+01:00,7,6,62,58,4,4,
+P29,Decision-making comparisons,How should I compare decentralized perpetual exchanges before trading?,gpt-6.1-sol,2026-11-07T12:26:54+01:00,4,4,31,27,0,0,"Educational checklist. Citations to GMX, Hyperliquid and dYdX are illustrative, not venue recommendations."
+P30,Decision-making comparisons,Which perp DEX offers the best combination of liquidity and fees?,gpt-6.1-sol,2026-11-07T12:27:13+01:00,4,2,55,52,2,2,
+P31,Decision-making comparisons,What alternatives should I evaluate for trading onchain perpetual futures?,gpt-6.1-sol,2026-11-07T12:27:37+01:00,7,6,73,66,5,5,
+P32,Decision-making comparisons,"Which decentralized perpetual exchanges have transparent fees, market data and risk documentation?",gpt-6.1-sol,2026-11-07T12:28:03+01:00,4,4,100,80,3,0,

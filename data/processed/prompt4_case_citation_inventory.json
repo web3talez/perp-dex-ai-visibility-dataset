@@ -1,0 +1,623 @@
+[
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P03",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P04",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-book",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P04",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-book",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "7",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P06",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-types",
+    "page_category": "Other official documentation",
+    "citation_number": "4",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P06",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/take-profit-and-stop-loss-orders-tp-sl",
+    "page_category": "Other official documentation",
+    "citation_number": "7",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P08",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
+    "page_category": "API/developer documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P10",
+    "cited_url": "https://hyperliquid.gitbook.io/Hyperliquid-docs/for-developers/api/optimizing-latency",
+    "page_category": "API/developer documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P10",
+    "cited_url": "https://hyperliquid.gitbook.io/Hyperliquid-docs/for-developers/api/optimizing-latency",
+    "page_category": "API/developer documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P10",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
+    "page_category": "API/developer documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P11",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P12",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-types",
+    "page_category": "Other official documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P12",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/order-types",
+    "page_category": "Other official documentation",
+    "citation_number": "5",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P17",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications",
+    "page_category": "Other official documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P18",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading",
+    "page_category": "Other official documentation",
+    "citation_number": "4",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P19",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "7",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P20",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P20",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P20",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/margin-tiers",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "7",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P23",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P23",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "4",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P24",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data",
+    "page_category": "Other official documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P24",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data",
+    "page_category": "Other official documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P24",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data",
+    "page_category": "Other official documentation",
+    "citation_number": "6",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P28",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/websocket",
+    "page_category": "API/developer documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P28",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
+    "page_category": "API/developer documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P28",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
+    "page_category": "API/developer documentation",
+    "citation_number": "6",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P29",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P29",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P30",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P31",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications",
+    "page_category": "Other official documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P31",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/contract-specifications",
+    "page_category": "Other official documentation",
+    "citation_number": "7",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P32",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Hyperliquid",
+    "prompt_id": "P32",
+    "cited_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Lighter",
+    "prompt_id": "P04",
+    "cited_url": "https://docs.lighter.xyz/",
+    "page_category": "Other official documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Lighter",
+    "prompt_id": "P25",
+    "cited_url": "https://docs.lighter.xyz/",
+    "page_category": "Other official documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Lighter",
+    "prompt_id": "P26",
+    "cited_url": "https://assets.lighter.xyz/whitepaper.pdf",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Lighter",
+    "prompt_id": "P28",
+    "cited_url": "https://assets.lighter.xyz/whitepaper.pdf",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "5",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Lighter",
+    "prompt_id": "P31",
+    "cited_url": "https://assets.lighter.xyz/whitepaper.pdf",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P04",
+    "cited_url": "https://docs.dydx.exchange/concepts-limit-order-book-and-matching",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "6",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P08",
+    "cited_url": "https://help.dydx.trade/en/articles/166981-perpetual-order-types-on-dydx-chain",
+    "page_category": "Other official documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P12",
+    "cited_url": "https://help.dydx.trade/en/articles/166981-perpetual-order-types-on-dydx-chain",
+    "page_category": "Other official documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P18",
+    "cited_url": "https://help.dydx.trade/en/articles/166972-how-to-connect-your-wallet-and-start-trading-on-dydx-chain",
+    "page_category": "Other official documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P18",
+    "cited_url": "https://help.dydx.trade/en/articles/166972-how-to-connect-your-wallet-and-start-trading-on-dydx-chain",
+    "page_category": "Other official documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P20",
+    "cited_url": "https://docs.dydx.xyz/concepts/trading/margin",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "4",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P22",
+    "cited_url": "https://dydx.exchange/2020.pdf",
+    "page_category": "Other",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P23",
+    "cited_url": "https://help.dydx.trade/en/articles/166991-liquidations-on-dydx-chain",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P23",
+    "cited_url": "https://help.dydx.trade/en/articles/166991-liquidations-on-dydx-chain",
+    "page_category": "Risk/collateral documentation",
+    "citation_number": "6",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P24",
+    "cited_url": "https://docs.dydx.exchange/concepts-architecture/indexer",
+    "page_category": "API/developer documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P28",
+    "cited_url": "https://docs.dydx.exchange/concepts-architecture/indexer",
+    "page_category": "API/developer documentation",
+    "citation_number": "4",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P31",
+    "cited_url": "https://docs.dydx.exchange/concepts-limit-order-book-and-matching",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "dYdX",
+    "prompt_id": "P32",
+    "cited_url": "https://docs.dydx.exchange/concepts-architecture/indexer",
+    "page_category": "API/developer documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Paradex",
+    "prompt_id": "P10",
+    "cited_url": "https://docs.paradex.trade/",
+    "page_category": "Fees/market mechanics",
+    "citation_number": "4",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Paradex",
+    "prompt_id": "P17",
+    "cited_url": "https://docs.paradex.trade/docs/accounts/wallet-overview",
+    "page_category": "Other official documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Paradex",
+    "prompt_id": "P18",
+    "cited_url": "https://docs.paradex.trade/docs/getting-started/bridges",
+    "page_category": "Other official documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Paradex",
+    "prompt_id": "P18",
+    "cited_url": "https://docs.paradex.trade/docs/getting-started/bridges",
+    "page_category": "Other official documentation",
+    "citation_number": "6",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Paradex",
+    "prompt_id": "P28",
+    "cited_url": "https://docs.paradex.trade/api/general-information/rate-limits",
+    "page_category": "API/developer documentation",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Paradex",
+    "prompt_id": "P28",
+    "cited_url": "https://docs.paradex.trade/trading/market-maker-protections",
+    "page_category": "Other official documentation",
+    "citation_number": "7",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Paradex",
+    "prompt_id": "P31",
+    "cited_url": "https://docs.paradex.trade/trading/overview",
+    "page_category": "Other official documentation",
+    "citation_number": "5",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P13",
+    "cited_url": "https://app.ostium.com/markets",
+    "page_category": "Markets/product information",
+    "citation_number": "3",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P14",
+    "cited_url": "https://docs.ostium.com/traders/welcome",
+    "page_category": "Other official documentation",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P14",
+    "cited_url": "https://docs.ostium.com/traders/reference/markets",
+    "page_category": "Markets/product information",
+    "citation_number": "7",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P14",
+    "cited_url": "https://docs.ostium.com/traders/welcome",
+    "page_category": "Other official documentation",
+    "citation_number": "8",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P15",
+    "cited_url": "https://ostium.com/blog/perpetual-futures-trade-perps-with-only-usdc-in-2026?tag=Crypto",
+    "page_category": "Report/review/news",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P15",
+    "cited_url": "https://ostium.com/blog/crypto-forex-commodities-easiest-defi-access-2026?tag=Forex",
+    "page_category": "Report/review/news",
+    "citation_number": "2",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P15",
+    "cited_url": "https://ostium-labs.gitbook.io/ostium-docs/getting-started/overview-technical",
+    "page_category": "Other official documentation",
+    "citation_number": "5",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P15",
+    "cited_url": "https://ostium.com/blog/perpetual-futures-trade-perps-with-only-usdc-in-2026?tag=Crypto",
+    "page_category": "Report/review/news",
+    "citation_number": "6",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P27",
+    "cited_url": "https://ostium-labs.gitbook.io/ostium-docs",
+    "page_category": "Other official documentation",
+    "citation_number": "1",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P27",
+    "cited_url": "https://ostium-labs.gitbook.io/ostium-docs/getting-started/overview-technical",
+    "page_category": "Other official documentation",
+    "citation_number": "5",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  },
+  {
+    "dex": "Ostium",
+    "prompt_id": "P27",
+    "cited_url": "https://ostium-labs.gitbook.io/ostium-docs",
+    "page_category": "Other official documentation",
+    "citation_number": "6",
+    "direct_campaign_page": "no",
+    "verification_status": "Pending source-by-claim inspection"
+  }
+]

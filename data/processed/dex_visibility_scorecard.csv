@@ -1,0 +1,19 @@
+dex,substantive_answer_count,explicit_shortlist_count,total_name_candidate_mentions,official_source_citation_occurrences,distinct_prompts_citing_owned_sources,not_endorsed_comparison_or_context,note
+Hyperliquid,24,16,29,33,18,5,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+dYdX,14,9,15,13,11,1,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+GMX,13,6,14,18,11,1,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Lighter,11,10,11,5,5,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Aster,8,5,9,3,3,1,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Paradex,6,5,6,7,5,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Variational,6,4,7,6,4,1,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Drift,6,3,6,6,5,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Gains Network,5,5,5,4,4,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Ostium,4,4,4,11,4,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+GRVT,4,3,4,2,2,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Avantis,3,3,3,3,3,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+edgeX,3,2,4,1,1,1,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Extended,2,2,3,3,2,1,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Pacifica,2,2,2,2,2,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Jupiter Perps,2,1,2,2,1,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+QFEX,1,0,1,0,0,0,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
+Orderly,0,0,1,0,0,1,Answer frequency is NOT trading recommendation probability; intent varies by prompt.
