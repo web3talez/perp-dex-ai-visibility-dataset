@@ -1,5 +1,5 @@
 """Validate released values and joins offline; no historical API calls are rerun."""
-import csv, json, hashlib, collections
+import csv, json, hashlib, collections, re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def read(name):
@@ -32,6 +32,10 @@ for x in r:
 for p in (ROOT/'data').rglob('*.csv'):
     rows=read(str(p.relative_to(ROOT)))
     assert rows==json.loads(p.with_suffix('.json').read_text()),p
+credential_pattern=re.compile(r'(?:ASIA|AKIA)[A-Z0-9]{16}|X-Amz-(?:Credential|Security-Token|Signature)(?:=|%3D)', re.I)
+for path in (ROOT/'data').rglob('*'):
+    if path.is_file():
+        assert not credential_pattern.search(path.read_text()), 'Credential material in '+str(path.relative_to(ROOT))
 for line in (ROOT/'SHA256SUMS').read_text().splitlines():
     digest,path=line.split('  ',1)
     assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest,path
