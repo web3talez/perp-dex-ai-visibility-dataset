@@ -11,3 +11,7 @@ Checks are reproducible with `python3 scripts/validate_dataset.py`. Validation c
 - Scanned released text for credential patterns and private paths/contact fields; reviewed research annotations and omitted editorial planning files. Removed API response IDs and raw-file references from response tables. Original source archives, workbook, drafts and private operational files are not shipped.
 
 Known differences: the older Combined metrics summary identified only two no-recommendation answers; detailed explicit-shortlist labels identify ten. The workbook preserves earlier NOT RUN notes alongside later completed technical sampling. These are documented rather than represented as new verification. Source claims and historical confidence labels remain subject to the limitations file.
+
+## Security sanitization — 2026-12-26
+
+Removed the query string from one third-party Substack S3 presigned URL in both consulted-source formats. Its URL validity window ended on 28 May 2026 at 05:20:52 UTC. The source host and object path remain; no rows or research observations were removed. Validation now rejects AWS access key identifiers and signed credential/token/signature query parameters in released data.

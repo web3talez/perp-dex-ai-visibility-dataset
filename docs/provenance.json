@@ -150,5 +150,16 @@
       "source_sha256": "b444f72e3345eaba625d77b26d2534d91ce2e964417927c3d6cfe25ba521e28a",
       "removed_columns": []
     }
-  ]
+  ],
+  "security_sanitization": {
+    "date": "2026-12-26",
+    "table": "data/raw/consulted_sources.csv",
+    "row_locator": {
+      "prompt_id": "P10",
+      "row_number_1_based": 462
+    },
+    "change": "Removed the entire query string from one Substack S3 presigned media URL, including temporary credential, token and signature parameters. Host and object path are preserved. The CSV and JSON mirrors are identical.",
+    "url_expiry_utc": "2026-05-28T05:20:52Z",
+    "research_counts_changed": false
+  }
 }
