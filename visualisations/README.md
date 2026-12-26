@@ -1,0 +1,1 @@
+The four figure PNGs are preserved from the Final Research archive. scripts/analysis_figures.py adapts the recovered figure code to this repository layout and derives displayed shortlist/citation counts from the released tables. repository-cover.png is the existing Web3talez cover for the original article, reused for this release.
